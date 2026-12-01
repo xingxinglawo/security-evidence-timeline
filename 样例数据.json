@@ -1,0 +1,36 @@
+{
+  "offset_correction_seconds": {
+    "gateway": 0,
+    "host": -20
+  },
+  "events": [
+    {
+      "id": "G2",
+      "source": "gateway",
+      "incident": "INC-1",
+      "time": "2026-11-30T08:01:10+08:00",
+      "evidence": "gateway.log#42"
+    },
+    {
+      "id": "H1",
+      "source": "host",
+      "incident": "INC-1",
+      "time": "2026-11-30T00:01:20+00:00",
+      "evidence": "host.log#19"
+    },
+    {
+      "id": "X1",
+      "source": "legacy",
+      "incident": "INC-1",
+      "time": "2026-11-30T08:02:00+08:00",
+      "evidence": "legacy.log#5"
+    },
+    {
+      "id": "G7",
+      "source": "gateway",
+      "incident": "INC-2",
+      "time": "2026-11-30T08:03:00+08:00",
+      "evidence": "gateway.log#67"
+    }
+  ]
+}
